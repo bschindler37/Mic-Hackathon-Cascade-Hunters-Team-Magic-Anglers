@@ -5,6 +5,8 @@
 **Team: The Magic Anglers** (Lara Bremer, Bastian Schindler, Aliaksandr Mazanik). Our submission to the challenge
 [Cascade Hunters: Teaching AI to Read Magic-Angle Graphene](https://omniscale-ai.github.io/cascade-hunters) at MIC Hackathon 3.
 
+**Video submission**: https://www.youtube.com/watch?v=5DqA1EkWUA4
+
 | Task | What | Result |
 |---|---|---|
 | 1 | detector of the cascade lines and their features (resets, pinned windows, splitting, jumps), applied to experiment and theory | Figures 1–2, Table 1 (`task1/`) |
