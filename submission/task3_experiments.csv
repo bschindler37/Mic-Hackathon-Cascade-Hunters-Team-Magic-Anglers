@@ -1,0 +1,5 @@
+dataset,panel,label,theta,theta_source,eps,eps_near_min,eps_near_max,w0w1,w0w1_near,strain_percent,strain_near,distance,splitting_meV,splitting_measured_meV
+wong2020,fig1c_low_res,Wong 1c,1.06,paper,4.5,4.0,9.5,0.7,0.7;0.8,0.1,0.1;0.2;0.4,0.6134,44.72,45.41
+wong2020,fig3a,Wong 3a,1.05,paper,9.5,7.5,9.5,0.8,0.7;0.8,0.2,0.2,0.6087,35.89,36.98
+choi2021natphys,fig4a,Choi 4a,1.06,paper,10.0,10.0,10.0,0.7,0.7,0.2,0.2,0.6483,31.77,31.57
+oh2021,fig1c,Oh 1c,1.1,paper,5.5,4.5,10.0,0.8,0.7;0.8;0.9,0.2,0.1;0.2;0.4,0.629,52.44,49.95

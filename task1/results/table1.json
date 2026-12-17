@@ -1,0 +1,614 @@
+{
+ "row1": {
+  "exp": 0.9107981220657277,
+  "qmc": 0.32673267326732675,
+  "qmc_strain": 0.8307692307692308,
+  "ipt_best": 0.5113636363636364,
+  "ipt_best_name": "th1.04_w0.7_xi10_eps10",
+  "ipt_ref_node": 0.2647058823529412,
+  "ipt_ref_node_check_ipt_b": 0.2647058823529412,
+  "strain_shifted_by_0.1": {
+   "-0.10": 0.7916666666666666,
+   "-0.05": 0.8061224489795918,
+   "+0.05": 0.7653061224489796,
+   "+0.10": 0.5979381443298969
+  },
+  "choi4a_vs_qmc1": 0.8222222222222222,
+  "oh1c_best_ipt_hole": 0.45454545454545453,
+  "best_ipt_all": {
+   "wong_high|hole": 0.5113636363636364,
+   "wong_low|hole": 0.4919786096256685,
+   "wong_low|electron": 0.0,
+   "oh_1c|hole": 0.45454545454545453,
+   "oh_1c|electron": 0.43103448275862066,
+   "choi_4a|hole": 0.6225165562913907,
+   "choi_4a|electron": 0.4
+  },
+  "best_ipt_name": {
+   "wong_high|hole": "th1.04_w0.7_xi10_eps10",
+   "wong_low|hole": "th1.00_w0.7_xi10_eps10",
+   "wong_low|electron": "th1.00_w0.7_xi10_eps10",
+   "oh_1c|hole": "th1.00_w0.7_xi10_eps4",
+   "oh_1c|electron": "th1.04_xi10_eps4",
+   "choi_4a|hole": "th1.02_w0.9_xi10_eps8",
+   "choi_4a|electron": "th1.04_xi10_eps4"
+  },
+  "best_electron_ctqmc": [
+   0.35789473684210527,
+   "oh_1c|qmc_b|electron"
+  ],
+  "best_electron_ipt": [
+   0.43103448275862066,
+   "oh_1c|electron"
+  ],
+  "ipt_ref_node_vs_ipt_b": {
+   "wong_high|hole": [
+    0.264706,
+    0.264706
+   ],
+   "wong_low|hole": [
+    0.244898,
+    0.244898
+   ],
+   "wong_low|electron": [
+    0.0,
+    0.0
+   ],
+   "oh_1c|hole": [
+    0.213115,
+    0.213115
+   ],
+   "oh_1c|electron": [
+    0.190476,
+    0.190476
+   ],
+   "choi_4a|hole": [
+    0.507937,
+    0.507937
+   ],
+   "choi_4a|electron": [
+    0.133333,
+    0.133333
+   ]
+  },
+  "all_runs": {
+   "wong_high|qmc1_b|hole": 0.3368421052631579,
+   "wong_high|qmc_b|hole": 0.32673267326732675,
+   "wong_high|qmc3_b|hole": 0.8307692307692308,
+   "wong_high|qmc5_b|hole": 0.23036649214659685,
+   "wong_high|qmc6_b|hole": 0.5207100591715976,
+   "wong_high|ipt_b|hole": 0.2647058823529412,
+   "wong_low|qmc1_b|hole": 0.29850746268656714,
+   "wong_low|qmc1_b|electron": 0.1511627906976744,
+   "wong_low|qmc_b|hole": 0.30985915492957744,
+   "wong_low|qmc_b|electron": 0.07228915662650602,
+   "wong_low|qmc3_b|hole": 0.7669902912621359,
+   "wong_low|qmc3_b|electron": 0.0,
+   "wong_low|qmc5_b|hole": 0.25742574257425743,
+   "wong_low|qmc6_b|hole": 0.5444444444444444,
+   "wong_low|qmc6_b|electron": 0.0,
+   "wong_low|ipt_b|hole": 0.24489795918367346,
+   "wong_low|ipt_b|electron": 0.0,
+   "oh_1c|qmc1_b|hole": 0.3409090909090909,
+   "oh_1c|qmc1_b|electron": 0.336734693877551,
+   "oh_1c|qmc_b|hole": 0.24468085106382978,
+   "oh_1c|qmc_b|electron": 0.35789473684210527,
+   "oh_1c|qmc3_b|hole": 0.32044198895027626,
+   "oh_1c|qmc3_b|electron": 0.3373493975903614,
+   "oh_1c|qmc5_b|hole": 0.3389830508474576,
+   "oh_1c|qmc6_b|hole": 0.23225806451612904,
+   "oh_1c|qmc6_b|electron": 0.2138364779874214,
+   "oh_1c|ipt_b|hole": 0.21311475409836064,
+   "oh_1c|ipt_b|electron": 0.19047619047619047,
+   "choi_4a|qmc1_b|hole": 0.8222222222222222,
+   "choi_4a|qmc1_b|electron": 0.34146341463414637,
+   "choi_4a|qmc_b|hole": 0.6458333333333334,
+   "choi_4a|qmc_b|electron": 0.23115577889447236,
+   "choi_4a|qmc3_b|hole": 0.41081081081081083,
+   "choi_4a|qmc3_b|electron": 0.34285714285714286,
+   "choi_4a|qmc5_b|hole": 0.3756906077348066,
+   "choi_4a|qmc6_b|hole": 0.5660377358490566,
+   "choi_4a|qmc6_b|electron": 0.21428571428571427,
+   "choi_4a|ipt_b|hole": 0.5079365079365079,
+   "choi_4a|ipt_b|electron": 0.13333333333333333
+  }
+ },
+ "row2": {
+  "CT-QMC #2": NaN,
+  "CT-QMC #3": 9.875,
+  "Wong 2020 Fig. 1c": 16.399998,
+  "Wong 2020 Fig. 1c high-res": NaN,
+  "Wong 2020 Fig. 3a": 11.700000499999998,
+  "Choi 2021 Fig. 4a": 17.5,
+  "Oh 2021 Fig. 1c": 23.5,
+  "Xiao 2026 Fig. 4a (QTM, flat-band k)": 14.5
+ },
+ "row3": {
+  "Wong 1c": 45.6,
+  "Wong 3a": 37.2,
+  "Choi 4a": 32.0,
+  "Oh 1c": 50.0,
+  "CT-QMC #2": 27.5,
+  "CT-QMC #3": 30.2,
+  "IPT th1.06 eps6": 54.5,
+  "IPT th1.06 eps10": 33.5
+ },
+ "row4": {
+  "theory": {
+   "CT-QMC #2": [
+    0.755,
+    0.675,
+    0.501
+   ],
+   "CT-QMC #3": [
+    0.449,
+    0.499,
+    0.501
+   ],
+   "IPT eps 6": [
+    0.4,
+    0.4,
+    0.35
+   ],
+   "IPT eps 10": [
+    0.5,
+    0.3,
+    0.5
+   ]
+  },
+  "measured": {
+   "Wong 2020 Fig. 1c": [
+    {
+     "window": [
+      0.14,
+      0.14
+     ],
+     "width": 0.0,
+     "cls": "cascade"
+    },
+    {
+     "window": [
+      -2.08,
+      -0.81
+     ],
+     "width": 1.27,
+     "cls": "persistent"
+    },
+    {
+     "window": [
+      2.35,
+      2.35
+     ],
+     "width": 0.0,
+     "cls": "cascade"
+    },
+    {
+     "window": [
+      4.25,
+      4.25
+     ],
+     "width": 0.0,
+     "cls": "cascade"
+    },
+    {
+     "window": [
+      1.3,
+      1.4
+     ],
+     "width": 0.11,
+     "cls": "cascade"
+    },
+    {
+     "window": [
+      -3.98,
+      -3.98
+     ],
+     "width": 0.0,
+     "cls": "cascade"
+    },
+    {
+     "window": [
+      5.2,
+      5.2
+     ],
+     "width": 0.0,
+     "cls": "cascade"
+    },
+    {
+     "window": [
+      -4.61,
+      -4.4
+     ],
+     "width": 0.21,
+     "cls": "cascade"
+    },
+    {
+     "window": [
+      4.78,
+      4.99
+     ],
+     "width": 0.21,
+     "cls": "cascade"
+    }
+   ],
+   "Wong 2020 Fig. 1c high-res": [
+    {
+     "window": [
+      0.2,
+      0.2
+     ],
+     "width": 0.0,
+     "cls": "cascade"
+    },
+    {
+     "window": [
+      -3.11,
+      -2.44
+     ],
+     "width": 0.66,
+     "cls": "cascade"
+    },
+    {
+     "window": [
+      -2.33,
+      -1.3
+     ],
+     "width": 1.03,
+     "cls": "persistent"
+    },
+    {
+     "window": [
+      -3.98,
+      -3.98
+     ],
+     "width": 0.0,
+     "cls": "cascade"
+    },
+    {
+     "window": [
+      -1.13,
+      -0.62
+     ],
+     "width": 0.51,
+     "cls": "cascade"
+    },
+    {
+     "window": [
+      -4.3,
+      -4.28
+     ],
+     "width": 0.02,
+     "cls": "cascade"
+    }
+   ],
+   "Wong 2020 Fig. 3a": [
+    {
+     "window": [
+      -0.4,
+      -0.19
+     ],
+     "width": 0.2,
+     "cls": "cascade"
+    },
+    {
+     "window": [
+      -1.73,
+      -1.22
+     ],
+     "width": 0.51,
+     "cls": "cascade"
+    },
+    {
+     "window": [
+      -4.13,
+      -4.13
+     ],
+     "width": 0.0,
+     "cls": "cascade"
+    },
+    {
+     "window": [
+      0.37,
+      0.68
+     ],
+     "width": 0.31,
+     "cls": "cascade"
+    },
+    {
+     "window": [
+      4.26,
+      4.46
+     ],
+     "width": 0.2,
+     "cls": "cascade"
+    },
+    {
+     "window": [
+      2.36,
+      2.36
+     ],
+     "width": 0.0,
+     "cls": "cascade"
+    },
+    {
+     "window": [
+      3.95,
+      3.95
+     ],
+     "width": 0.0,
+     "cls": "cascade"
+    },
+    {
+     "window": [
+      2.31,
+      2.31
+     ],
+     "width": 0.0,
+     "cls": "cascade"
+    },
+    {
+     "window": [
+      4.51,
+      4.51
+     ],
+     "width": 0.0,
+     "cls": "cascade"
+    },
+    {
+     "window": [
+      -4.49,
+      -4.44
+     ],
+     "width": 0.05,
+     "cls": "cascade"
+    }
+   ],
+   "Choi 2021 Fig. 4a": [
+    {
+     "window": [
+      -3.19,
+      -0.45
+     ],
+     "width": 2.74,
+     "cls": "persistent"
+    },
+    {
+     "window": [
+      1.27,
+      2.81
+     ],
+     "width": 1.54,
+     "cls": "persistent"
+    },
+    {
+     "window": [
+      1.24,
+      2.05
+     ],
+     "width": 0.81,
+     "cls": "cascade"
+    },
+    {
+     "window": [
+      -4.47,
+      -4.14
+     ],
+     "width": 0.33,
+     "cls": "cascade"
+    },
+    {
+     "window": [
+      -4.16,
+      -4.12
+     ],
+     "width": 0.03,
+     "cls": "cascade"
+    },
+    {
+     "window": [
+      3.99,
+      4.01
+     ],
+     "width": 0.02,
+     "cls": "cascade"
+    }
+   ],
+   "Oh 2021 Fig. 1c": [
+    {
+     "window": [
+      0.81,
+      1.99
+     ],
+     "width": 1.17,
+     "cls": "persistent"
+    },
+    {
+     "window": [
+      -2.34,
+      -1.32
+     ],
+     "width": 1.02,
+     "cls": "persistent"
+    },
+    {
+     "window": [
+      -3.27,
+      -1.35
+     ],
+     "width": 1.92,
+     "cls": "persistent"
+    },
+    {
+     "window": [
+      -3.08,
+      -2.98
+     ],
+     "width": 0.1,
+     "cls": "cascade"
+    },
+    {
+     "window": [
+      2.76,
+      2.84
+     ],
+     "width": 0.08,
+     "cls": "cascade"
+    },
+    {
+     "window": [
+      2.78,
+      2.86
+     ],
+     "width": 0.08,
+     "cls": "cascade"
+    },
+    {
+     "window": [
+      4.36,
+      4.61
+     ],
+     "width": 0.25,
+     "cls": "cascade"
+    },
+    {
+     "window": [
+      -4.42,
+      -4.19
+     ],
+     "width": 0.23,
+     "cls": "cascade"
+    },
+    {
+     "window": [
+      4.66,
+      4.66
+     ],
+     "width": 0.0,
+     "cls": "cascade"
+    }
+   ],
+   "Xiao 2026 Fig. 4a (QTM, flat-band k)": [
+    {
+     "window": [
+      1.0,
+      1.1
+     ],
+     "width": 0.1,
+     "cls": "cascade"
+    },
+    {
+     "window": [
+      -3.45,
+      -1.75
+     ],
+     "width": 1.7,
+     "cls": "persistent"
+    },
+    {
+     "window": [
+      1.75,
+      1.75
+     ],
+     "width": 0.0,
+     "cls": "cascade"
+    }
+   ]
+  }
+ },
+ "row5": {
+  "measured": {
+   "Xiao 0.98\u00b0": {
+    "1": [
+     0.22,
+     5.6
+    ],
+    "2": [
+     0.52,
+     5.9
+    ],
+    "3": [
+     0.54,
+     3.1
+    ]
+   },
+   "Xiao 1.13\u00b0": {
+    "1": [
+     0.28,
+     18.5
+    ],
+    "2": [
+     0.34,
+     19.9
+    ],
+    "3": [
+     0.3,
+     12.3
+    ]
+   },
+   "Yu Fig. 1c (1.7 K)": {
+    "1": [
+     0.32,
+     5.5
+    ],
+    "2": [
+     0.32,
+     12.5
+    ],
+    "3": [
+     0.22,
+     6.8
+    ]
+   },
+   "Yu 1.09\u00b0 (B \u2264 0.3 T)": {
+    "1": [
+     0.32,
+     4.8
+    ],
+    "2": [
+     0.34,
+     12.6
+    ],
+    "3": [
+     0.26,
+     7.5
+    ]
+   },
+   "Zhang 1.06\u00b0 (4.6 K)": {
+    "1": [
+     0.18,
+     14.9
+    ],
+    "2": [
+     0.24,
+     15.2
+    ],
+    "3": [
+     0.24,
+     8.5
+    ]
+   }
+  },
+  "theory": {
+   "IPT \u03b8 1.06 \u03b5 6": {
+    "1": 0.04,
+    "2": 0.04,
+    "3": -0.12
+   },
+   "IPT \u03b8 1.06 \u03b5 10": {
+    "1": 0.06,
+    "2": 0.06,
+    "3": -0.22
+   }
+  },
+  "ct_qmc_strain_jumps": [
+   1.0,
+   2.1,
+   3.1
+  ],
+  "wong3a_jumps": [
+   1.29,
+   2.31,
+   3.28
+  ]
+ }
+}
