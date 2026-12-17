@@ -1,0 +1,17 @@
+# TRIQS side of the environment (conda). Only needed to regenerate the NCA cascades.
+#   mamba env create -f task3/nca_solver/triqs-environment.yml
+# NOTE: `triqs-all` 4.0.0.school2026 comes from the `triqs-summer-school` channel.
+#       triqs_xca is NOT included; build it from source, see task3/nca_solver/README.md.
+name: triqs
+channels:
+  - conda-forge
+  - triqs-summer-school
+dependencies:
+  - python=3.14
+  - triqs-all
+  - h5py
+  - mpi4py
+  - cvxpy
+  - sympy
+  - jupyter
+  - pandoc

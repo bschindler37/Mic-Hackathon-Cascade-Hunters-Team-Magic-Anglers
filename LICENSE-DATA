@@ -1,0 +1,9 @@
+The NCA cascades in task3/nca_344/ (the .npz files and index.csv) are licensed under the
+Creative Commons Attribution 4.0 International licence (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+Copyright (c) 2026 Lara Bremer, Bastian Schindler, Aliaksandr Mazanik.
+Attribution: "NCA cascades with heterostrain, Cascade Hunters submission of Team Magic Anglers (MIC Hackathon 3, 2026)".
+
+The organisers' dataset (downloaded by scripts/get_data.py into data/, not part of this repository) keeps its own licence.
+The code is under the MIT licence (LICENSE).
